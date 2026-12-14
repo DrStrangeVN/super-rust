@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "playbooks": {
+    "migrate-rustify": {
+      "name": "Rewrite & Migrate Anything to Rust",
+      "file": "companions/rust-playbooks/migrate-rustify.md"
+    },
+    "desktop-mobile-apps": {
+      "name": "Desktop, macOS Native & Mobile Rust Apps",
+      "file": "companions/rust-playbooks/desktop-mobile-apps.md"
+    },
+    "web-api-edge-wasm": {
+      "name": "Web Full-Stack, API, Edge & WASM in Rust",
+      "file": "companions/rust-playbooks/web-api-edge-wasm.md"
+    },
+    "rust-craft-safety": {
+      "name": "Core Rust Craft, Async & Unsafe Audit",
+      "file": "companions/rust-playbooks/rust-craft-safety.md"
+    },
+    "perf-size-profiling": {
+      "name": "Extreme Performance, Binary Size & PGO",
+      "file": "companions/rust-playbooks/perf-size-profiling.md"
+    },
+    "cli-systems-ai-ffi": {
+      "name": "CLI/TUI, Multi-Language FFI & Rust AI Agents",
+      "file": "companions/rust-playbooks/cli-systems-ai-ffi.md"
+    }
+  },
+  "archetypes": [
+    {
+      "id": "rust-anything-rewrite",
+      "title": "Whole-App & Piece-by-Piece Migration to Rust (rust-anything)",
+      "primaryPlaybook": "migrate-rustify",
+      "keywords": [
+        "rustify", "rust anything", "rust-anything", "rust everything", "chuyen sang rust",
+        "chuyen app sang rust", "chuyen web sang rust", "chuyen doi sang rust",
+        "viet lai bang rust", "rewrite in rust", "port to rust", "migrate to rust",
+        "convert to rust", "doi sang rust", "chuyen code sang rust"
+      ],
+      "templateRefs": [],
+      "engineRefs": [
+        "engines/rust-anything/SKILL.md",
+        "engines/rewrite-rs/INDEX.md",
+        "engines/google-migrate-rust/SKILL.md"
+      ],
+      "rules": [
+        "Run super-rust-inspect <repo> before touching code.",
+        "Record original behavior and verify parity via rust-anything diff and gate before lifting."
+      ]
+    },
+    {
+      "id": "electron-web-to-tauri",
+      "title": "Convert Electron / React / Vite / Next.js App to Tauri v2 + Rust",
+      "primaryPlaybook": "migrate-rustify",
+      "keywords": [
+        "electron", "electron react", "chuyen electron", "sang tauri",
+        "chuyen electron sang rust", "electron sang tauri", "electron to tauri",
+        "chuyen web thanh app rust", "boc web thanh app rust", "react sang tauri",
+        "nextjs sang tauri", "vite sang tauri", "thay electron bang rust", "tauri migration"
+      ],
+      "templateRefs": ["companions/rust-playbooks/desktop-mobile-apps.md"],
+      "engineRefs": [
+        "engines/tauri-skills/INDEX.md",
+        "engines/rust-anything/SKILL.md"
+      ],
+      "rules": [
+        "Preserve working Web UI first and migrate privileged Node/Electron IPC handlers into typed #[tauri::command] Rust handlers.",
+        "Lock down src-tauri/capabilities/default.json with least-privilege ACL scopes."
+      ]
+    },
+    {
+      "id": "python-to-rust-pyo3",
+      "title": "Accelerate or Port Python / FastAPI App to Rust (PyO3 / rust-anything)",
+      "primaryPlaybook": "migrate-rustify",
+      "keywords": [
+        "python sang rust", "python to rust", "port python", "pyo3", "maturin",
+        "fastapi sang rust", "tang toc python bang rust", "chuyen python sang rust"
+      ],
+      "templateRefs": ["companions/rust-playbooks/cli-systems-ai-ffi.md"],
+      "engineRefs": [
+        "engines/rust-anything/languages/python.md",
+        "engines/rewrite-rs/skills/porting/port-from-python/SKILL.md"
+      ],
+      "rules": [
+        "Use PyO3 + maturin with GIL release (py.allow_threads) for hot-path offload, or rust-anything for full standalone rewrite."
+      ]
+    },
+    {
+      "id": "ts-node-to-rust-napi",
+      "title": "Accelerate or Port TypeScript / Node.js App to Rust (NAPI-RS / rust-anything)",
+      "primaryPlaybook": "migrate-rustify",
+      "keywords": [
+        "typescript sang rust", "ts sang rust", "nodejs sang rust", "node to rust",
+        "typescript to rust", "port typescript", "napi-rs", "napi rs", "addon rust cho node"
+      ],
+      "templateRefs": ["companions/rust-playbooks/cli-systems-ai-ffi.md"],
+      "engineRefs": [
+        "engines/rust-anything/languages/typescript.md",
+        "engines/rewrite-rs/skills/porting/port-from-typescript/SKILL.md"
+      ],
+      "rules": [
+        "Use NAPI-RS for zero-copy Node/TS native addons, or rust-anything whole-app mode to lift the full server/CLI."
+      ]
+    },
+    {
+      "id": "legacy-cpp-safe-rust-pgo",
+      "title": "Legacy C/C++/Java/Fortran to 100% Safe Rust + SIMD/PGO (Google)",
+      "primaryPlaybook": "migrate-rustify",
+      "keywords": [
+        "c++", "legacy c++", "migrate legacy", "safe rust", "simd",
+        "c sang rust", "cpp sang rust", "c++ to rust", "c2rust", "legacy to rust",
+        "java sang rust", "go sang rust", "fortran sang rust", "safe rust pgo", "simd rust migration"
+      ],
+      "templateRefs": ["companions/rust-playbooks/perf-size-profiling.md"],
+      "engineRefs": [
+        "engines/google-migrate-rust/SKILL.md",
+        "engines/rewrite-rs/skills/porting/port-from-cpp/SKILL.md",
+        "engines/google-unsafe-rust/SKILL.md"
+      ],
+      "rules": [
+        "Establish deterministic oracle tests and baseline benchmarks before porting.",
+        "Eliminate unsafe blocks with SoA/SIMD safe Rust and validate PGO speedup."
+      ]
+    },
+    {
+      "id": "tauri-desktop-mobile",
+      "title": "Build Cross-Platform Desktop & Mobile App with Tauri v2",
+      "primaryPlaybook": "desktop-mobile-apps",
+      "keywords": [
+        "tauri", "tauri v2", "tauri 2", "app desktop rust", "viet app bang rust",
+        "app desktop bang rust", "app macos rust", "desktop mobile rust", "tauri command",
+        "tauri tray", "tauri updater", "tauri ios", "tauri android"
+      ],
+      "templateRefs": [],
+      "engineRefs": [
+        "engines/tauri-skills/INDEX.md",
+        "engines/leonardomso-rust/SKILL.md"
+      ],
+      "rules": [
+        "Scaffold with super-rust-scaffold tauri-app or pnpm create tauri-app and enforce Tauri v2 capability ACLs."
+      ]
+    },
+    {
+      "id": "gpui-macos-liquid-glass",
+      "title": "Native 120fps macOS Tahoe 26 Liquid Glass App with Zed GPUI",
+      "primaryPlaybook": "desktop-mobile-apps",
+      "keywords": [
+        "gpui", "gpui-kit", "gpui component", "zed gpui", "liquid glass", "liquid glass rust",
+        "hieu ung liquid glass", "nsglasseffectview", "app native macos rust", "app desktop macos",
+        "120fps rust", "tahoe rust", "tahoe 26", "t-app rust"
+      ],
+      "templateRefs": [],
+      "engineRefs": [
+        "engines/gpui-kit/INDEX.md",
+        "engines/gpui-liquid-glass/SKILL.md",
+        "engines/leonardomso-rust/SKILL.md"
+      ],
+      "rules": [
+        "Use NSGlassEffectView guarded for macOS 26+ with clean NSVisualEffectView fallback on older macOS.",
+        "Coordinate palette and spacing tokens with super-ui."
+      ]
+    },
+    {
+      "id": "dioxus-fullstack-app",
+      "title": "100% Pure-Rust Multi-Platform App (Web + Desktop + Mobile) with Dioxus",
+      "primaryPlaybook": "desktop-mobile-apps",
+      "keywords": [
+        "dioxus", "rsx", "pure rust ui", "egui", "iced", "slint",
+        "100% rust app", "cross platform pure rust", "mobile app pure rust"
+      ],
+      "templateRefs": ["companions/rust-playbooks/web-api-edge-wasm.md"],
+      "engineRefs": [
+        "engines/leonardomso-rust/SKILL.md",
+        "engines/actionbook-rust/INDEX.md"
+      ],
+      "rules": [
+        "Isolate pure domain logic in crates/core so tests run natively without GUI."
+      ]
+    },
+    {
+      "id": "axum-tokio-api",
+      "title": "High-Performance Backend REST / WebSocket API with Axum + Tokio + SQLx",
+      "primaryPlaybook": "web-api-edge-wasm",
+      "keywords": [
+        "axum", "actix", "loco", "backend rust", "api rust", "web server rust",
+        "websocket rust", "sqlx", "seaorm", "microservice rust", "rest api rust"
+      ],
+      "templateRefs": [],
+      "engineRefs": [
+        "engines/wshobson-rust-async/SKILL.md",
+        "engines/apollo-rust/SKILL.md",
+        "engines/actionbook-rust/skills/domain-web/SKILL.md"
+      ],
+      "rules": [
+        "Use structured ApiError (thiserror + IntoResponse), graceful shutdown, bounded channels, and tower::ServiceExt::oneshot tests."
+      ]
+    },
+    {
+      "id": "leptos-wasm-web",
+      "title": "WebAssembly (wasm-bindgen) & Leptos Reactive Web App in Rust",
+      "primaryPlaybook": "web-api-edge-wasm",
+      "keywords": [
+        "leptos", "wasm", "webassembly", "wasm-bindgen", "wasm-pack", "trunk",
+        "web bang rust", "lam web bang rust", "frontend rust", "rust tren trinh duyet"
+      ],
+      "templateRefs": ["companions/rust-playbooks/perf-size-profiling.md"],
+      "engineRefs": [
+        "engines/leonardomso-rust/SKILL.md",
+        "engines/actionbook-rust/skills/domain-web/SKILL.md"
+      ],
+      "rules": [
+        "Minimize JS<->WASM crossings by batching typed arrays and strip release WASM with opt-level='z' + wasm-opt."
+      ]
+    },
+    {
+      "id": "cloudflare-workers-rs",
+      "title": "Cloudflare Workers & Edge Services in Rust (workers-rs)",
+      "primaryPlaybook": "web-api-edge-wasm",
+      "keywords": [
+        "workers-rs", "cloudflare rust", "cloudflare workers rust", "edge rust",
+        "durable objects rust", "wrangler rust"
+      ],
+      "templateRefs": [],
+      "engineRefs": [
+        "engines/leonardomso-rust/SKILL.md",
+        "engines/apollo-rust/SKILL.md"
+      ],
+      "rules": [
+        "Keep business logic in a native-testable core crate and optimize WASM bundle size for Workers cold starts."
+      ]
+    },
+    {
+      "id": "rust-craft-review-idioms",
+      "title": "Production Rust Architecture, Idioms, Borrow Checker & Code Review",
+      "primaryPlaybook": "rust-craft-safety",
+      "keywords": [
+        "code review rust", "refactor rust", "borrow checker", "lifetime", "ownership",
+        "clippy", "idiomatic rust", "best practices rust", "thiserror", "anyhow",
+        "workspace rust", "sua loi rust", "chuan hoa rust", "rust guidelines"
+      ],
+      "templateRefs": [],
+      "engineRefs": [
+        "engines/leonardomso-rust/SKILL.md",
+        "engines/microsoft-rust/INDEX.md",
+        "engines/rewrite-rs/INDEX.md"
+      ],
+      "rules": [
+        "Zero unwrap()/expect() in production paths; pass cargo fmt --check, cargo clippy -- -D warnings, and cargo nextest."
+      ]
+    },
+    {
+      "id": "rust-async-concurrency",
+      "title": "Async Tokio, Concurrency, Channels & Lock-Free Patterns",
+      "primaryPlaybook": "rust-craft-safety",
+      "keywords": [
+        "tokio", "async rust", "concurrency rust", "rayon", "mutex", "deadlock rust",
+        "send sync", "pin", "select!", "backpressure", "da luong rust"
+      ],
+      "templateRefs": [],
+      "engineRefs": [
+        "engines/wshobson-rust-async/SKILL.md",
+        "engines/rewrite-rs/skills/rust/async-rust/SKILL.md",
+        "engines/actionbook-rust/skills/m07-concurrency/SKILL.md"
+      ],
+      "rules": [
+        "Never hold std::sync::Mutex guards across .await; isolate CPU loops via spawn_blocking or rayon."
+      ]
+    },
+    {
+      "id": "rust-unsafe-ffi-audit",
+      "title": "Unsafe Rust Security Review, Memory Model & FFI Safety",
+      "primaryPlaybook": "rust-craft-safety",
+      "keywords": [
+        "unsafe rust", "audit unsafe", "ffi rust", "miri", "raw pointer", "uniffi",
+        "swift rust ffi", "cbindgen", "bindgen", "cxx", "ub rust", "memory safety"
+      ],
+      "templateRefs": ["companions/rust-playbooks/cli-systems-ai-ffi.md"],
+      "engineRefs": [
+        "engines/google-unsafe-rust/SKILL.md",
+        "engines/rewrite-rs/skills/misc/rust-ffi/SKILL.md",
+        "engines/microsoft-rust/INDEX.md"
+      ],
+      "rules": [
+        "Document every unsafe block with a formal // SAFETY: invariant and never unwind panics across extern 'C'."
+      ]
+    },
+    {
+      "id": "rust-perf-binary-size",
+      "title": "Rust Performance Tuning, Flamegraph Profiling, LLVM PGO & Binary Slimming",
+      "primaryPlaybook": "perf-size-profiling",
+      "keywords": [
+        "toi uu rust", "toi uu hieu nang rust", "perf rust", "performance rust",
+        "pgo", "lto", "flamegraph", "criterion", "giam dung luong binary",
+        "min sized rust", "cargo bloat", "sccache", "compile cham", "toi uu toc do"
+      ],
+      "templateRefs": [],
+      "engineRefs": [
+        "engines/rewrite-rs/skills/rust/rust-performance/SKILL.md",
+        "engines/google-migrate-rust/SKILL.md",
+        "engines/apollo-rust/SKILL.md"
+      ],
+      "rules": [
+        "Benchmark before and after using hyperfine or criterion; optimize allocations and cache layout before micro-tweaks."
+      ]
+    },
+    {
+      "id": "rust-cli-tui-ai-agents",
+      "title": "High-Speed CLI/TUI Tools & Rust AI/LLM Agents (clap, ratatui, rig, candle)",
+      "primaryPlaybook": "cli-systems-ai-ffi",
+      "keywords": [
+        "cli rust", "viet tool rust", "tui rust", "clap", "ratatui",
+        "ai agent rust", "rig", "candle", "llm rust", "mcp server rust", "rmcp"
+      ],
+      "templateRefs": [],
+      "engineRefs": [
+        "engines/actionbook-rust/skills/domain-cli/SKILL.md",
+        "engines/rust-anything/new-app.md",
+        "engines/leonardomso-rust/SKILL.md"
+      ],
+      "rules": [
+        "Keep main.rs thin, expose --json mode for automation, and test CLI behavior with assert_cmd."
+      ]
+    }
+  ]
+}
