@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:40:05.706Z",
+  "updatedAt": "2026-12-18T01:34:47.581Z",
   "engines": {
     "actionbook-rust": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "02e1fc572a830921a7109d34b566289d05117389",
-      "commitDate": "2026-12-03T18:21:43-05:00",
+      "sha": "7bb6475737811c4e20d6cee177d582b091ad44e0",
+      "commitDate": "2026-12-14T13:07:53-05:00",
       "fileCount": 10
     },
     "google-migrate-rust": {
@@ -28,8 +28,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "72f55229d7eab28c4b0cfdee983396e6e9e0bc0d",
-      "commitDate": "2026-12-13T11:27:54-08:00",
+      "sha": "60948ba761a0047bf5b5dd1bb81da830e584422b",
+      "commitDate": "2026-12-17T16:21:00-08:00",
       "fileCount": 4
     },
     "google-unsafe-rust": {
@@ -38,9 +38,9 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "f42c0bc2d68fb3daecb16cbff8a658ffcf1001f4",
-      "commitDate": "2026-12-07T12:44:54-08:00",
-      "fileCount": 9
+      "sha": "62f509f04bb2d454145649f9990c9eb061e61dc2",
+      "commitDate": "2026-12-15T14:30:53-08:00",
+      "fileCount": 10
     },
     "gpui-kit": {
       "type": "git",
@@ -48,8 +48,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f8c41f6cfc3e146a8f9b1b95a3ac1930c83c021f",
-      "commitDate": "2026-12-14T12:35:12+07:00",
+      "sha": "1cbd95552b4d5025c67ac777c9a6f24967b1ef4c",
+      "commitDate": "2026-12-18T04:48:14+08:00",
       "fileCount": 30
     },
     "gpui-liquid-glass": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "3ae0b7b850b9bf45ba470ca478a0d86bf4d5c84d",
-      "commitDate": "2026-12-13T23:08:20+03:00",
+      "sha": "c5d82f1838e09ed8e3c0cd81bae829a0c09d423a",
+      "commitDate": "2026-12-18T01:13:54+03:00",
       "fileCount": 14
     },
     "tauri-skills": {
@@ -108,8 +108,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "77b57c4913873a0f8cab7db45116038dc18a27f0",
-      "commitDate": "2026-10-04T01:04:16+08:00",
+      "sha": "ec476b097e46d9cc9a41dd0409efb9e2376fa059",
+      "commitDate": "2026-12-15T14:13:20+08:00",
       "fileCount": 293
     },
     "wshobson-rust-async": {
@@ -118,8 +118,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-      "commitDate": "2026-12-12T10:42:04-05:00",
+      "sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "commitDate": "2026-12-14T12:34:46-05:00",
       "fileCount": 2
     }
   },
@@ -128,13 +128,13 @@
       "repo": "https://github.com/ast-grep/ast-grep.git",
       "branch": "main",
       "role": "Rust AST structural code search, lint & rewrite engine",
-      "sha": "61adac85495af4bfcb8ee0c1fb66df0849c309e2"
+      "sha": "0aa08816719d451d918171a0ca8dd8be225a0078"
     },
     "axum": {
       "repo": "https://github.com/tokio-rs/axum.git",
       "branch": "main",
       "role": "Ergonomic async HTTP/WebSocket backend framework on Tokio",
-      "sha": "ad697e7a04ae95ea4f25b47189c3b368d3ac683b"
+      "sha": "b04b2988591c79793d964ebdac2b50e88eccc648"
     },
     "c2rust": {
       "repo": "https://github.com/immunant/c2rust.git",
@@ -152,13 +152,13 @@
       "repo": "https://github.com/DioxusLabs/dioxus.git",
       "branch": "main",
       "role": "Fullstack Rust UI framework for web, desktop & mobile",
-      "sha": "a95cb5ca9a8158c24537ce111846439c89cc3cf7"
+      "sha": "0755852005c500343d08e5a26a7c699b9a32896c"
     },
     "egui": {
       "repo": "https://github.com/emilk/egui.git",
       "branch": "main",
       "role": "Immediate-mode Rust GUI for native & WASM tools",
-      "sha": "8eb1d277db1811d96594f6dad394df57683c1e04"
+      "sha": "74e4dac7ac472446af76e8e6ec85581bb777fdfb"
     },
     "iced": {
       "repo": "https://github.com/iced-rs/iced.git",
@@ -170,7 +170,7 @@
       "repo": "https://github.com/leptos-rs/leptos.git",
       "branch": "main",
       "role": "Fine-grained reactive SSR/WASM web framework in Rust",
-      "sha": "5638f4e9c213be823271c86bb60140662d9bdca4"
+      "sha": "ce577d597c345103ff5b24771ceacac20fcfd3ce"
     },
     "loco": {
       "repo": "https://github.com/loco-rs/loco.git",
@@ -188,7 +188,7 @@
       "repo": "https://github.com/napi-rs/napi-rs.git",
       "branch": "main",
       "role": "Zero-overhead compiled Node.js/TypeScript native addons in Rust",
-      "sha": "3d3711b212a3408fca6857237dce8831e3d26af1"
+      "sha": "bf033f6834b1f4ec3cae8a87e9c7f68eb39d3e8b"
     },
     "perf-book": {
       "repo": "https://github.com/nnethercote/perf-book.git",
@@ -200,43 +200,43 @@
       "repo": "https://github.com/PyO3/pyo3.git",
       "branch": "main",
       "role": "Rust bindings & native extension modules for Python",
-      "sha": "0c932d0a1530b84331f911699423c6a17ef31b30"
+      "sha": "c7db3b5e2b5d2dd0cc33b8ef087ab14dbcf23398"
     },
     "rig": {
       "repo": "https://github.com/0xPlaygrounds/rig.git",
       "branch": "main",
       "role": "Modular LLM & AI agent application framework in Rust",
-      "sha": "bb47539f91fc032c06b7ef05dbb34021d68b129a"
+      "sha": "4b4e4ead1cdac79041aeb871a10766aa95cc83de"
     },
     "slint": {
       "repo": "https://github.com/slint-ui/slint.git",
       "branch": "master",
       "role": "Declarative native GUI toolkit for Rust desktop & embedded",
-      "sha": "3d92501e991e1923c1cda605abebc1b33095f5a6"
+      "sha": "25b4d0ac652a0ba08caf4dc6bf15bf3a96b821e0"
     },
     "tauri": {
       "repo": "https://github.com/tauri-apps/tauri.git",
       "branch": "dev",
       "role": "Cross-platform desktop & mobile apps with Rust core + Web UI",
-      "sha": "f5702eddfb05dd99207091e3e2ff562f322f93d7"
+      "sha": "33b8fbe6987ea639abd14fdb54758c4940defe3b"
     },
     "wasm-bindgen": {
       "repo": "https://github.com/wasm-bindgen/wasm-bindgen.git",
       "branch": "main",
       "role": "High-level Rust <-> JS/WebAssembly interoperability",
-      "sha": "eefe4b9952ee709afa8d14076c31204ddff67ed0"
+      "sha": "83a73900e0ec9745ef12d4a031a7aeb535960f13"
     },
     "workers-rs": {
       "repo": "https://github.com/cloudflare/workers-rs.git",
       "branch": "main",
       "role": "Cloudflare Workers written in 100% Rust via WebAssembly",
-      "sha": "204bdca762779083edd204c647e8fcc91b5f5211"
+      "sha": "58101582410e04538fd8cea440a2827f1fe62a3c"
     },
     "zed-gpui": {
       "repo": "https://github.com/zed-industries/zed.git",
       "branch": "main",
       "role": "GPU-accelerated native Rust UI framework (GPUI)",
-      "sha": "c83be5b12dd520ce67c7ce22b5e53ebb2ee7ab0b"
+      "sha": "11f973cc2d2beaa15fd5f9eeffedd231446927f3"
     }
   }
 }
