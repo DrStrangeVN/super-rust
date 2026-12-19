@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:34:47.581Z",
+  "updatedAt": "2026-12-19T01:37:08.834Z",
   "engines": {
     "actionbook-rust": {
       "type": "git",
@@ -28,8 +28,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "60948ba761a0047bf5b5dd1bb81da830e584422b",
-      "commitDate": "2026-12-17T16:21:00-08:00",
+      "sha": "4f45609398939b38c39045e4c1d0a184b99838ac",
+      "commitDate": "2026-12-18T16:08:15-08:00",
       "fileCount": 4
     },
     "google-unsafe-rust": {
@@ -48,8 +48,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "1cbd95552b4d5025c67ac777c9a6f24967b1ef4c",
-      "commitDate": "2026-12-18T04:48:14+08:00",
+      "sha": "813b630ca6878ca6b7508c2c6a65177bdfd55f0a",
+      "commitDate": "2026-12-19T07:18:06+08:00",
       "fileCount": 30
     },
     "gpui-liquid-glass": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "c5d82f1838e09ed8e3c0cd81bae829a0c09d423a",
-      "commitDate": "2026-12-18T01:13:54+03:00",
+      "sha": "a2a4601ddc3f22b60084c3f94de382a9044e3bad",
+      "commitDate": "2026-12-19T00:21:49+03:00",
       "fileCount": 14
     },
     "tauri-skills": {
@@ -128,7 +128,7 @@
       "repo": "https://github.com/ast-grep/ast-grep.git",
       "branch": "main",
       "role": "Rust AST structural code search, lint & rewrite engine",
-      "sha": "0aa08816719d451d918171a0ca8dd8be225a0078"
+      "sha": "4f0efdb746763bb886c37d9093e572aa9ce6b29c"
     },
     "axum": {
       "repo": "https://github.com/tokio-rs/axum.git",
@@ -152,7 +152,7 @@
       "repo": "https://github.com/DioxusLabs/dioxus.git",
       "branch": "main",
       "role": "Fullstack Rust UI framework for web, desktop & mobile",
-      "sha": "0755852005c500343d08e5a26a7c699b9a32896c"
+      "sha": "2f6dc6f6e2e9f166b36948c461da6a5ae1c7a21a"
     },
     "egui": {
       "repo": "https://github.com/emilk/egui.git",
@@ -170,7 +170,7 @@
       "repo": "https://github.com/leptos-rs/leptos.git",
       "branch": "main",
       "role": "Fine-grained reactive SSR/WASM web framework in Rust",
-      "sha": "ce577d597c345103ff5b24771ceacac20fcfd3ce"
+      "sha": "5385e265e6affb527d3bffe77d8fe6f24803195d"
     },
     "loco": {
       "repo": "https://github.com/loco-rs/loco.git",
@@ -200,25 +200,25 @@
       "repo": "https://github.com/PyO3/pyo3.git",
       "branch": "main",
       "role": "Rust bindings & native extension modules for Python",
-      "sha": "c7db3b5e2b5d2dd0cc33b8ef087ab14dbcf23398"
+      "sha": "36518aada10072d58f85b8161f1a0499349f20b6"
     },
     "rig": {
       "repo": "https://github.com/0xPlaygrounds/rig.git",
       "branch": "main",
       "role": "Modular LLM & AI agent application framework in Rust",
-      "sha": "4b4e4ead1cdac79041aeb871a10766aa95cc83de"
+      "sha": "0385440ef1e5f53cd9cf432a798fda6df658dbc5"
     },
     "slint": {
       "repo": "https://github.com/slint-ui/slint.git",
       "branch": "master",
       "role": "Declarative native GUI toolkit for Rust desktop & embedded",
-      "sha": "25b4d0ac652a0ba08caf4dc6bf15bf3a96b821e0"
+      "sha": "41206dc095438aeecd1fbf5af523dc3ec00d30da"
     },
     "tauri": {
       "repo": "https://github.com/tauri-apps/tauri.git",
       "branch": "dev",
       "role": "Cross-platform desktop & mobile apps with Rust core + Web UI",
-      "sha": "33b8fbe6987ea639abd14fdb54758c4940defe3b"
+      "sha": "acbafd457c499f61f1dab258b9c25838f2389164"
     },
     "wasm-bindgen": {
       "repo": "https://github.com/wasm-bindgen/wasm-bindgen.git",
@@ -230,13 +230,13 @@
       "repo": "https://github.com/cloudflare/workers-rs.git",
       "branch": "main",
       "role": "Cloudflare Workers written in 100% Rust via WebAssembly",
-      "sha": "58101582410e04538fd8cea440a2827f1fe62a3c"
+      "sha": "e748e24eb916cf77f5b6c02614a719462011a93d"
     },
     "zed-gpui": {
       "repo": "https://github.com/zed-industries/zed.git",
       "branch": "main",
       "role": "GPU-accelerated native Rust UI framework (GPUI)",
-      "sha": "11f973cc2d2beaa15fd5f9eeffedd231446927f3"
+      "sha": "cb38974d3f5cce7decb41cb55cef34ee4ffad113"
     }
   }
 }
