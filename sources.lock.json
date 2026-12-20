@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:37:08.834Z",
+  "updatedAt": "2026-12-20T01:34:03.605Z",
   "engines": {
     "actionbook-rust": {
       "type": "git",
@@ -48,8 +48,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "813b630ca6878ca6b7508c2c6a65177bdfd55f0a",
-      "commitDate": "2026-12-19T07:18:06+08:00",
+      "sha": "ce41d5f9dd15b0c79b24284760c21f4be0d2159a",
+      "commitDate": "2026-12-20T07:48:42+07:00",
       "fileCount": 30
     },
     "gpui-liquid-glass": {
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "a2a4601ddc3f22b60084c3f94de382a9044e3bad",
-      "commitDate": "2026-12-19T00:21:49+03:00",
+      "sha": "f78a9d9f1268fbb18b80c9f4bffc8db8d64ce708",
+      "commitDate": "2026-12-20T02:35:16+03:00",
       "fileCount": 14
     },
     "tauri-skills": {
@@ -128,7 +128,7 @@
       "repo": "https://github.com/ast-grep/ast-grep.git",
       "branch": "main",
       "role": "Rust AST structural code search, lint & rewrite engine",
-      "sha": "4f0efdb746763bb886c37d9093e572aa9ce6b29c"
+      "sha": "29361a498faac4ed3399209656d3772f38501548"
     },
     "axum": {
       "repo": "https://github.com/tokio-rs/axum.git",
@@ -206,19 +206,19 @@
       "repo": "https://github.com/0xPlaygrounds/rig.git",
       "branch": "main",
       "role": "Modular LLM & AI agent application framework in Rust",
-      "sha": "0385440ef1e5f53cd9cf432a798fda6df658dbc5"
+      "sha": "ae83275ae17b7d268bf98d1afce4f212d2af6497"
     },
     "slint": {
       "repo": "https://github.com/slint-ui/slint.git",
       "branch": "master",
       "role": "Declarative native GUI toolkit for Rust desktop & embedded",
-      "sha": "41206dc095438aeecd1fbf5af523dc3ec00d30da"
+      "sha": "185e1a90501b494925d357754a26c07d24e82625"
     },
     "tauri": {
       "repo": "https://github.com/tauri-apps/tauri.git",
       "branch": "dev",
       "role": "Cross-platform desktop & mobile apps with Rust core + Web UI",
-      "sha": "acbafd457c499f61f1dab258b9c25838f2389164"
+      "sha": "edad2989b721ac75f11c73a6a5447f5299915899"
     },
     "wasm-bindgen": {
       "repo": "https://github.com/wasm-bindgen/wasm-bindgen.git",
@@ -236,7 +236,7 @@
       "repo": "https://github.com/zed-industries/zed.git",
       "branch": "main",
       "role": "GPU-accelerated native Rust UI framework (GPUI)",
-      "sha": "cb38974d3f5cce7decb41cb55cef34ee4ffad113"
+      "sha": "ea378e1a69fad0984c8507b5dfa1f3e126348d6c"
     }
   }
 }
